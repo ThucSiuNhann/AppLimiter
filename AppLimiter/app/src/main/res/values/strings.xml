@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">App Limiter</string>
+    <string name="accessibility_description">Theo dõi app đang mở để đếm thời gian dùng và đưa bạn về màn hình chính khi hết giờ. Không đọc nội dung màn hình.</string>
+</resources>
